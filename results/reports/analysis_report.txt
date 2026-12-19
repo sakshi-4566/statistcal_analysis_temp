@@ -1,0 +1,21 @@
+TEMPERATURE AND HUMIDITY ANALYSIS
+SIMULATED DATA - FOR SOFTWARE TESTING
+========================================
+
+TEMPERATURE
+mean: 26.77
+median: 27.10
+minimum: 24.50
+maximum: 28.20
+variance: 1.37
+standard_deviation: 1.17
+
+HUMIDITY
+mean: 67.51
+median: 66.75
+minimum: 64.70
+maximum: 72.00
+variance: 5.46
+standard_deviation: 2.34
+
+Temperature-Humidity Correlation: -1.00
